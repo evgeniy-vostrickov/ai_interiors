@@ -1,0 +1,54 @@
+@import '/app/colors.scss';
+
+.section-work-examples {
+    background-color: $color-black;
+    color: $color-white;
+    &__wrapper {
+        padding-top: 41px;
+        padding-bottom: 136px;
+        & h1 {
+            line-height: 39px;
+        }
+        & h2 {
+            line-height: 24px;
+            margin: 28px 0 112px 0;
+        }
+    }
+    &__slider {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        width: 100vw;
+        scrollbar-width: thin;
+        scrollbar-color: black gray;
+        margin-left: 20px;
+        padding-right: 20px;
+    }
+    &__slider > img {
+        flex: 0 0 auto;
+        margin-right: 20px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .section-work-examples {
+        &__wrapper {
+            padding-bottom: 72px;
+            & h2 {
+                margin: 20px 0 84px 0;
+            }
+        }
+        &__slider {
+            & > img {
+                width: 461px;
+            }
+        }
+    }
+}
+
+@media (min-width: 1660px) {
+    .section-work-examples__slider {
+        justify-content: center;
+        margin-left: 0;
+    }
+}

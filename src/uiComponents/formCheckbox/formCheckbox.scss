@@ -1,0 +1,11 @@
+@import '/app/colors.scss';
+
+.form__checkbox-field {
+    padding: 0 !important;
+    &:hover svg {
+        fill: $color-blue;
+    }
+    &.Mui-disabled svg {
+        fill: $color-gray;
+    }
+}

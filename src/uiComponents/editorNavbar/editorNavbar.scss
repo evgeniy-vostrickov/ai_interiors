@@ -1,0 +1,17 @@
+@import '/app/colors.scss';
+
+.editor-navigate {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    height: 40px;
+    background-color: $color-green;
+    color: $color-white;
+    & .active-link {
+        color: white;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-thickness: 1px;
+    }
+}

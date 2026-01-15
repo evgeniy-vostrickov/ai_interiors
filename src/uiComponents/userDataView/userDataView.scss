@@ -1,0 +1,15 @@
+@import '/app/colors.scss';
+
+.user-data {
+    &__field-name {
+        height: 24px;
+        line-height: 24px !important;
+        color: black;
+        font-weight: 500 !important;
+    }
+    &__field-value {
+        height: 24px;
+        line-height: 24px !important;
+        color: $color-black;
+    }
+}

@@ -1,0 +1,40 @@
+@import 'app/colors.scss';
+
+.list-images {
+    &__image {
+        object-fit: cover;
+        cursor: pointer;
+        &-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        &-caption {
+            line-height: 20px;
+            height: 20px;
+            text-align: center;
+            color: black;
+        }
+    }
+    &__empty-list {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        h3 {
+            font-size: 15px;
+        }
+    }
+}
+
+.watch-image-window-container {
+    background: linear-gradient(#eeeaea 5%, #e7d8c5 100%);
+    width: 853px;
+    max-height: 633px;
+}
+
+@media (max-width: 960px) {
+    .watch-image-window-container {
+        width: 90%;
+    }
+}

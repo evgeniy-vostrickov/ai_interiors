@@ -1,0 +1,12 @@
+.editor-slider {
+    width: 71px;
+    &__item {
+        padding: 7px 13px 10px 13px;
+        &-title {
+            line-height: 8px !important;
+            height: 8px;
+            font-size: 10px !important;
+            text-align: center;
+        }
+    }
+}

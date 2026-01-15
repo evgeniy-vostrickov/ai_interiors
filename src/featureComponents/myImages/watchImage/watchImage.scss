@@ -1,0 +1,40 @@
+@import 'app/colors.scss';
+
+.watch-image {
+    padding: 58px 20px 27px 20px;
+    color: $color-black;
+    line-height: 0;
+    &__image {
+        position: relative !important;
+        object-fit: contain;
+        &-wrapper {
+            display: flex;
+            justify-content: center;
+        }
+    }
+    &__image-info {
+        padding-top: 16px;
+        & h4 {
+            font-weight: 400;
+            height: 28px;
+            line-height: 28px;
+        }
+    }
+    &__text-black {
+        color: black;
+        font-weight: 500 !important;
+    }
+    &__loader {
+        width: 853px;
+        height: 633px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (max-width: 960px) {
+    .watch-image__loader {
+        height: 400px;
+    }
+}

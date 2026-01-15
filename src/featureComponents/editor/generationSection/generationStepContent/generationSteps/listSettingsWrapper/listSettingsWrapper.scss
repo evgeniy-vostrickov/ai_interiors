@@ -1,0 +1,10 @@
+.generation-settings {
+    display: flex;
+    gap: 20px;
+    flex-grow: 1;
+    &__loader-wrapper,
+    &__error {
+        text-align: center;
+        flex-grow: 1;
+    }
+}

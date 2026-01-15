@@ -1,0 +1,33 @@
+@import '/app/colors.scss';
+
+.sidebar-menu {
+    background-color: #141414;
+    color: $color-white;
+    .MuiListItemButton-root {
+        padding: 0;
+        &.Mui-disabled {
+            opacity: 0.5;
+        }
+        &:hover svg {
+            fill: $color-blue;
+        }
+        &:hover {
+            color: $color-blue;
+        }
+        & .MuiTouchRipple-root {
+            display: none;
+        }
+    }
+    &__item {
+        line-height: 0;
+        &_active {
+            background-color: $color-black;
+        }
+        &_permanent {
+            color: $color-blue;
+            svg {
+                fill: $color-blue;
+            }
+        }
+    }
+}

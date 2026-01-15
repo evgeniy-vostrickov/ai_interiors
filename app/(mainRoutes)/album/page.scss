@@ -1,0 +1,11 @@
+.images-page {
+    height: 100%;
+    background: linear-gradient(#eeeaea 5%, #e7d8c5 100%);
+    & .list-images {
+        &__container {
+            height: 100%;
+            padding-top: 28px;
+            padding-bottom: 34px;
+        }
+    }
+}

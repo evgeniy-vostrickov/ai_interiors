@@ -1,0 +1,22 @@
+@import '/app/colors.scss';
+
+.control-buttons {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    right: 1px;
+    z-index: 1;
+    &__row {
+        display: flex;
+        justify-content: flex-end;
+    }
+    & .button-wrapper {
+        line-height: 0;
+        background: rgba(0, 0, 0, 0.2);
+        &:hover svg {
+            fill: $color-green;
+        }
+        cursor: pointer;
+    }
+}

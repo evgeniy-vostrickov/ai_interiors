@@ -1,0 +1,24 @@
+.shared-layout {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    &__names-column {
+        width: 234px;
+        text-align: left;
+    }
+    &__activation-column {
+        width: 82px;
+        text-align: center;
+    }
+    &__list-item {
+        height: 24px;
+        line-height: 24px !important;
+        margin-bottom: 4px !important;
+        & .MuiCheckbox-root.Mui-disabled svg {
+            fill: #999999 !important;
+        }
+    }
+    & .bold-text {
+        font-weight: 600 !important;
+    }
+}

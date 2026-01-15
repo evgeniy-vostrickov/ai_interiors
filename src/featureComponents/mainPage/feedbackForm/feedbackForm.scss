@@ -1,0 +1,30 @@
+@import '/app/colors.scss';
+
+.feedback-form {
+    &__file-fields {
+        margin: 20px 0 30px 0 !important;
+    }
+    &__checkbox-field {
+        margin-bottom: 17px !important;
+    }
+    &__response {
+        height: 17px;
+        text-align: center;
+        margin-top: 5px !important;
+    }
+    & .form__text-field {
+        min-width: 372px;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .feedback-form {
+        & .form__text-field {
+            margin-bottom: 4px;
+        }
+        &__checkbox-field {
+            margin-bottom: 11px !important;
+        }
+    }
+}

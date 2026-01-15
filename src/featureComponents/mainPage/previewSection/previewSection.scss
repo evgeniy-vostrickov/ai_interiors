@@ -1,0 +1,32 @@
+@import '/app/colors.scss';
+
+.section-preview {
+    background: no-repeat url('../../../../public/img/mainPage/sectionPreview-background.png');
+    background-position: left bottom;
+    background-size: cover;
+    color: $color-dark;
+    &__wrapper {
+        padding-top: 41px;
+        padding-bottom: 140px;
+        text-align: right;
+        & h1 {
+            line-height: 39px;
+            margin-bottom: 85px;
+        }
+        & h2 {
+            margin-bottom: 152px;
+            line-height: 25px;
+        }
+    }
+}
+
+@media (max-width: 1200px) {
+    .section-preview {
+        &__wrapper {
+            padding-bottom: 84px;
+            & h2 {
+                margin-bottom: 105px;
+            }
+        }
+    }
+}

@@ -1,0 +1,20 @@
+@import '/app/colors.scss';
+
+.modal-window {
+    &__wrapper {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    &__cross {
+        height: 24px;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        cursor: pointer;
+        &:hover svg {
+            fill: $color-blue;
+        }
+    }
+}

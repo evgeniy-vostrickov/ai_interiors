@@ -1,0 +1,29 @@
+@import '/app/colors.scss';
+
+.confirm-window {
+    &__container {
+        background-color: $color-black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 65px 91px;
+    }
+    &__text-window {
+        font-weight: 400 !important;
+        color: white;
+        height: 48px !important;
+        line-height: 48px !important;
+        margin-bottom: 20px !important;
+        text-align: center;
+    }
+    &__buttons-container {
+        width: 386px;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .confirm-window__container {
+        width: 90%;
+    }
+}

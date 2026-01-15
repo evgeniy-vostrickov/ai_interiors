@@ -1,0 +1,33 @@
+@import '/app/colors.scss';
+
+.editor-slider__slider-sizes {
+    width: 132px;
+    height: 60px;
+    position: absolute;
+    left: 50px;
+    top: 209px;
+    background-color: $color-black;
+    color: white;
+    padding: 22px 14px;
+    &-title {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        font-size: 10px;
+    }
+    & .MuiSlider-root {
+        padding: 5px 0;
+        margin: 0;
+        & .MuiSlider-markLabel {
+            color: white;
+            font-size: 10px;
+            top: 13px;
+        }
+        & span:nth-child(4) {
+            left: 10px !important;
+        }
+        & span:nth-child(6) {
+            left: 90px !important;
+        }
+    }
+}

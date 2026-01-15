@@ -1,0 +1,36 @@
+@import '/app/colors.scss';
+
+.file-fields {
+    & .file-info {
+        height: 100%;
+        color: white;
+    }
+    & .field-info {
+        height: 20px;
+        font-size: 10px;
+        font-weight: 300;
+        line-height: 1;
+    }
+    & .MuiInputLabel-root {
+        cursor: pointer;
+        border: 1px dotted white;
+        height: 48px;
+        &.Mui-disabled {
+            border-color: $color-gray;
+            & .file-info {
+                color: $color-gray;
+            }
+            & + .field-info {
+                color: $color-gray;
+            }
+        }
+    }
+    & .MuiInput-root {
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        display: block;
+        width: 0;
+        height: 0;
+    }
+}

@@ -1,0 +1,49 @@
+@import '/app/colors.scss';
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px 0 0;
+    height: 60px;
+    background-color: black;
+    color: white;
+    &__navigate {
+        display: flex;
+        gap: 20px;
+        margin: 10px 0 10px 0;
+        height: 40px;
+        &:has(#language-select) {
+            & .Mui-focused .MuiOutlinedInput-notchedOutline {
+                border: none;
+            }
+        }
+    }
+    &__item {
+        cursor: pointer;
+        padding: 0 20px 0 20px;
+    }
+    &__item:hover {
+        color: $color-blue;
+    }
+    & #language-select {
+        color: white;
+        font-size: 14px;
+        line-height: 40px;
+        &:hover {
+            color: $color-blue;
+            & ~ .MuiSelect-icon {
+                color: $color-blue;
+            }
+        }
+        & ~ .MuiSelect-icon {
+            color: white;
+            width: 15px;
+            height: 15px;
+            top: 13px;
+            right: -5px;
+        }
+        padding: 0 !important;
+        width: 32px;
+    }
+}

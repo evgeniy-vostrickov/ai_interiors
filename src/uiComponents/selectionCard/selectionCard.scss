@@ -1,0 +1,36 @@
+@import '/app/colors.scss';
+
+.selection-card {
+    width: 132px;
+    height: 85px;
+    position: relative;
+    text-align: center;
+    cursor: pointer;
+    & img {
+        object-fit: cover;
+    }
+    & h4 {
+        position: absolute;
+        width: 100%;
+        top: calc(50% - 16px / 2);
+    }
+    & .selection-card__lens {
+        position: absolute;
+        top: 0;
+        height: 100%;
+        width: 100%;
+        background-color: black;
+        opacity: 0.4;
+    }
+    &:hover .selection-card__lens,
+    &__active .selection-card__lens {
+        background-color: $color-green;
+        opacity: 0.5;
+    }
+}
+
+@media (max-width: 1200px) {
+    .selection-card {
+        width: 118px;
+    }
+}

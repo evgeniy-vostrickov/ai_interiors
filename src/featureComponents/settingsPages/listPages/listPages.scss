@@ -1,0 +1,30 @@
+.settings-page {
+    &__main-content {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    &__control {
+        display: flex;
+        position: relative;
+        &-button {
+            width: 183px;
+        }
+    }
+    &__connection-button {
+        width: 183px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .settings-page {
+        &__control-button,
+        &__connection-button {
+            width: 176px;
+        }
+        &__connection-button {
+            padding: 0 !important;
+        }
+    }
+}

@@ -1,0 +1,15 @@
+@import '/app/colors.scss';
+
+.button-link {
+    &:hover {
+        box-shadow: 0 6px 3px -3px rgba(0, 0, 0, 0.3);
+    }
+    a {
+        display: inline-block;
+        height: 45px;
+        line-height: 45px;
+        margin: 0 auto;
+        color: white;
+        background-color: $color-dark;
+    }
+}

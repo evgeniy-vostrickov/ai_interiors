@@ -1,0 +1,11 @@
+.modal-window-sizes {
+    width: 1200px;
+    height: 705px;
+}
+
+@media (max-width: 1200px) {
+    .modal-window-sizes {
+        width: 90%;
+        height: 650px;
+    }
+}

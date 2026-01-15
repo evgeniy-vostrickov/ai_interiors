@@ -1,0 +1,18 @@
+@import '/app/colors.scss';
+
+.checkbox-field {
+    & .MuiTypography-root {
+        color: white;
+        height: fit-content;
+        margin-left: 30px;
+        white-space: normal;
+        &.Mui-disabled {
+            color: $color-gray;
+            & a {
+                color: $color-gray;
+                cursor: default;
+                pointer-events: none;
+            }
+        }
+    }
+}

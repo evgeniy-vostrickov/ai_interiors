@@ -1,0 +1,40 @@
+@import '/app/colors.scss';
+
+.form__text-field {
+    &__input {
+        padding: 14px 12px !important;
+        background: $color-white;
+        border-radius: 0 !important;
+        .MuiOutlinedInput-notchedOutline {
+            border: 0px !important;
+        }
+        &.Mui-disabled {
+            background-color: $color-gray;
+            color: #a0a0a0;
+        }
+        & > input {
+            height: 20px;
+            padding: 0;
+            &:-webkit-autofill {
+                transition: background-color 1000s ease-in-out 0s;
+            }
+        }
+    }
+    &__label {
+        font-weight: 300 !important;
+        height: 20px;
+        &.Mui-disabled {
+            color: #646464;
+        }
+        &-star {
+            margin-left: 3px;
+            color: #ff3d00;
+        }
+        &-color-white {
+            color: $color-white;
+        }
+        &-color-black {
+            color: $color-black;
+        }
+    }
+}

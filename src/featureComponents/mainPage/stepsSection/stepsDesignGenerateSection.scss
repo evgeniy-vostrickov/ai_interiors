@@ -1,0 +1,51 @@
+@import '/app/colors.scss';
+
+.section-steps {
+    color: $color-dark;
+    &__wrapper {
+        padding-top: 41px;
+        padding-bottom: 88px;
+        & h1 {
+            line-height: 39px;
+            text-align: center;
+        }
+    }
+    &__container-cards {
+        margin-top: 76px;
+    }
+    &__card-wrapper {
+        & > div {
+            width: 234px;
+        }
+        height: 184px;
+        & h2 {
+            margin-top: 20px;
+        }
+    }
+}
+
+@media (max-width: 1200px) {
+    .section-steps {
+        &__wrapper {
+            padding-bottom: 50px;
+        }
+        &__container-cards {
+            margin-top: 52px;
+        }
+        &__card-wrapper {
+            height: 140px !important;
+            & > div {
+                width: 215px;
+            }
+        }
+    }
+}
+
+@media (max-width: 960px) {
+    .section-steps {
+        &__card-wrapper:nth-child(2n + 1) {
+            display: flex;
+            justify-content: flex-end;
+        }
+    }
+}
